@@ -4,10 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা | অফিশিয়াল নিউজ পোর্টাল ও আর্কাইভ ২০২৬</title>
-  <meta name="description" content="ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা (বাংলাদেশ স্কাউটস, ঢাকা জেলা রোভার)-এর অফিশিয়াল ডিজিটাল নিউজ পোর্টাল। ২০২৬ সালের স্কাউট প্রশিক্ষণ, ডে ক্যাম্প, জাতীয় স্বেচ্ছাসেবা এবং জাতীয় অ্যাওয়ার্ড অর্জনের প্রামাণ্য আর্কাইভ।" />
-  <meta name="keywords" content="Friends Open Scout Group Dhaka, ফ্রেন্ডস ওপেন স্কাউট গ্রুপ ঢাকা, Bangladesh Scouts, Rover Scout Dhaka, ঢাকা জেলা রোভার, বুয়েট ডে ক্যাম্প ২০২৬, ৯ম প্রতিষ্ঠাবার্ষিকী, জাতীয় ঈদগাহ স্কাউট সেবা, সমাজ উন্নয়ন অ্যাওয়ার্ড" />
+  <meta name="description" content="ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা (বাংলাদেশ স্কাউটস, ঢাকা জেলা রোভার)-এর অফিশিয়াল ডিজিটাল নিউজ পোর্টাল। ২০২৬ সালের স্কাউট প্রশিক্ষণ, ডে ক্যাম্প, আন্তর্জাতিক স্কাউট স্কার্ফ দিবস, জাতীয় স্বেচ্ছাসেবা এবং জাতীয় অ্যাওয়ার্ড অর্জনের প্রামাণ্য আর্কাইভ।" />
+  <meta name="keywords" content="Friends Open Scout Group Dhaka, ফ্রেন্ডস ওপেন স্কাউট গ্রুপ ঢাকা, Bangladesh Scouts, Rover Scout Dhaka, ঢাকা জেলা রোভার, আন্তর্জাতিক স্কাউট স্কার্ফ দিবস ২০২৬, বুয়েট ডে ক্যাম্প ২০২৬, ৯ম প্রতিষ্ঠাবার্ষিকী, জাতীয় ঈদগাহ স্কাউট সেবা, সমাজ উন্নয়ন অ্যাওয়ার্ড" />
   <meta name="robots" content="index, follow" />
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,7 +29,6 @@
     }
   }
   </script>
-
   <style>
     :root {
       --primary: #1b4332;
@@ -67,7 +65,6 @@
     }
     header h1 { font-size: 28px; margin-bottom: 6px; }
     header p { font-size: 15px; opacity: 0.92; }
-
     .container {
       max-width: 980px;
       margin: 28px auto;
@@ -144,7 +141,7 @@
     .photo-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
+      gap: 14px;
       margin: 16px 0;
     }
     .photo-grid.single {
@@ -157,6 +154,25 @@
       border: 1px solid var(--border);
       object-fit: cover;
       display: block;
+    }
+    .photo-card {
+      background: #f9fbfa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .photo-card img {
+      border: none;
+      border-radius: 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .photo-card figcaption {
+      padding: 10px 12px;
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.5;
     }
     .news-tag {
       display: inline-block;
@@ -181,26 +197,70 @@
   </style>
 </head>
 <body>
-
   <header>
     <div class="badge">বাংলাদেশ স্কাউটস • ঢাকা জেলা রোভার</div>
     <h1>ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা</h1>
     <p>অফিশিয়াল ডিজিটাল নিউজ পোর্টাল ও প্রামাণ্য আর্কাইভ (২০২৬)</p>
   </header>
-
   <main class="container">
     <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterNews('all', this)">সব সংবাদ (১৬)</button>
+      <button class="filter-btn active" onclick="filterNews('all', this)">সব সংবাদ (১৭)</button>
       <button class="filter-btn" onclick="filterNews('award', this)">অর্জন, নেতৃত্ব ও সম্মাননা (৬)</button>
-      <button class="filter-btn" onclick="filterNews('service', this)">জাতীয় ও সামাজিক সেবা (৫)</button>
+      <button class="filter-btn" onclick="filterNews('service', this)">জাতীয় ও সামাজিক সেবা (৬)</button>
       <button class="filter-btn" onclick="filterNews('training', this)">ক্যাম্প ও প্রশিক্ষণ (৫)</button>
     </div>
-
-    <h2 class="section-title">জানুয়ারি – জুলাই ২০২৬ — প্রকাশিত সংবাদ ও কার্যক্রম</h2>
-
+    <h2 class="section-title">জানুয়ারি – আগস্ট ২০২৬ — প্রকাশিত সংবাদ ও কার্যক্রম</h2>
     <section class="news-list" id="newsGrid">
-
-      <!-- সংবাদ ১: বুয়েট ডে ক্যাম্প ২০২৬ -->
+      <!-- সংবাদ ১: আন্তর্জাতিক স্কাউট স্কার্ফ দিবস ২০২৬ -->
+      <article class="news-card" data-category="service">
+        <div class="news-meta">০১ আগস্ট ২০২৬ • ঢাকা</div>
+        <h2>আন্তর্জাতিক স্কাউট স্কার্ফ দিবস ২০২৬: স্কার্ফ পরিধান করে গত ১ বছরে জাতীয় ও মানবিক সেবার প্রামাণ্য চিত্র</h2>
+        <p>০১ আগস্ট, ২০২৬ ইং তারিখ আন্তর্জাতিক স্কাউট স্কার্ফ দিবস। বিশ্বব্যাপী স্কাউটিংয়ের ঐক্য, ভ্রাতৃত্ব ও সেবার প্রতীক স্কাউট স্কার্ফকে সম্মান জানিয়ে গত ১ বছরে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা-এর স্কার্ফ পরিধান করে রোভার স্কাউটদের জাতীয় ও সামাজিক সেবা প্রদানের নির্বাচিত কিছু স্থিরচিত্র তুলে ধরা হলো।</p>
+        <div class="photo-grid">
+          <figure class="photo-card">
+            <img src="IMG_6355.jpeg" alt="ফ্রেন্ডস ওপেন স্কাউট গ্রুপ স্কার্ফ প্রদর্শনী" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>ফ্রেন্ডস ওপেন বলতে বুঝায় বন্ধুত্বের দ্বার সকলের জন্য উন্মুক্ত।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6356.jpeg" alt="স্কাউটিং এর গুরুত্ব ও স্কাউটিং প্রোগ্রাম নিয়ে আলোচনা" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>স্কাউটিং এর গুরুত্ব ও স্কাউটিং প্রোগ্রাম নিয়ে খোলামেলা আলোচনার আয়োজন করে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6357.jpeg" alt="ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর সিনিয়র রোভার মেট মহোদয়গণ" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর সিনিয়র রোভার মেট মহোদয়গণ।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6358.jpeg" alt="কড়াইল বস্তির আগুন নিয়ন্ত্রণে রোভার মেট শাহরিয়ার আহম্মেদ" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>কড়াইল বস্তির আগুন নিয়ন্ত্রণে ফ্রন্টলাইনে নেতৃত্ব দিচ্ছেন ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর রোভার মেট শাহরিয়ার আহম্মেদ।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6359.jpeg" alt="ডেঙ্গু সচেতনতা প্রোগ্রামে গার্ল ইন রোভার" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>ডেঙ্গু সচেতনতা প্রোগ্রাম এ সিটি কর্পোরেশন এর সাথে সহযোগিতা করছে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর গার্ল ইন রোভার।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6360.jpeg" alt="টাইফয়েড টিকা প্রদান ক্যাম্পেইনে রোভার সদস্যবৃন্দ" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>টাইফয়েড টিকা প্রদান ক্যাম্পেইনে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর রোভার সদস্য বৃন্দ।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6361.jpeg" alt="শব্দ দূষণ রোধে মাঠে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>শব্দ দূষণ রোধ করতে অন্যান্য সংগঠন এর সাথে মাঠে রয়েছে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6362.jpeg" alt="শব্দ দূষণ প্রতিরোধে সহকারী রোভার মেট সাজিদুল ইসলাম" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>শব্দ দূষণ প্রতিরোধে মাঠে থেকে সক্রিয় ভূমিকা পালন করছেন ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর সহকারী রোভার মেট সাজিদুল ইসলাম।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6363.jpeg" alt="জাতীয় শিক্ষা সপ্তাহে সহকারী রোভার মেট সাজিদুল ইসলাম" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>জাতীয় শিক্ষা সপ্তাহে সেবা প্রদান করছেন ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর সহকারী রোভার মেট সাজিদুল ইসলাম।</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="IMG_6364.jpeg" alt="ম্যাজিস্ট্রেটের সাথে বাজার পরিদর্শনে রোভার সদস্য শাফায়েত ইসলাম" loading="lazy" onerror="this.parentElement.style.display='none'" />
+            <figcaption>ম্যাজিস্ট্রেট এর সাথে মাঠে থেকে বাজার পরিদর্শন করছেন ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা এর রোভার সদস্য শাফায়েত ইসলাম।</figcaption>
+          </figure>
+        </div>
+        <span class="news-tag">জাতীয় ও সামাজিক সেবা</span>
+      </article>
+      <!-- সংবাদ ২: বুয়েট ডে ক্যাম্প ২০২৬ -->
       <article class="news-card" data-category="training">
         <div class="news-meta">৩১ জুলাই ২০২৬ • বুয়েট প্রাঙ্গণ, ঢাকা</div>
         <h2>বুয়েট প্রাঙ্গণে অনুষ্ঠিত ‘ডে ক্যাম্প ২০২৬’-এ অংশগ্রহণ</h2>
@@ -218,8 +278,7 @@
         </div>
         <span class="news-tag">ক্যাম্প ও প্রশিক্ষণ</span>
       </article>
-
-      <!-- সংবাদ ২: আন্তর্জাতিক শব্দ সচেতনতা দিবস -->
+      <!-- সংবাদ ৩: আন্তর্জাতিক শব্দ সচেতনতা দিবস -->
       <article class="news-card" data-category="service">
         <div class="news-meta">২৯ এপ্রিল ২০২৬ • ঢাকা</div>
         <h2>আন্তর্জাতিক শব্দ সচেতনতা দিবস ২০২৬-এ জনসচেতনতামূলক প্রচারণা</h2>
@@ -238,8 +297,7 @@
         </div>
         <span class="news-tag">জাতীয় ও সামাজিক সেবা</span>
       </article>
-
-      <!-- সংবাদ ৩: রিফাত বিন খালেদ সিনিয়র রোভার মেট -->
+      <!-- সংবাদ ৪: রিফাত বিন খালেদ সিনিয়র রোভার মেট -->
       <article class="news-card" data-category="award">
         <div class="news-meta">১৪ এপ্রিল ২০২৬ • ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা</div>
         <h2>সিনিয়র রোভার মেট হিসেবে রিফাত বিন খালেদ-এর নিয়োগ</h2>
@@ -251,8 +309,7 @@
         </div>
         <span class="news-tag">অর্জন, নেতৃত্ব ও সম্মাননা</span>
       </article>
-
-      <!-- সংবাদ ৪: ৯ম প্রতিষ্ঠাবার্ষিকী -->
+      <!-- সংবাদ ৫: ৯ম প্রতিষ্ঠাবার্ষিকী -->
       <article class="news-card" data-category="award">
         <div class="news-meta">১১ এপ্রিল ২০২৬ • ঢাকা</div>
         <h2>গৌরবময় ৯ম প্রতিষ্ঠাবার্ষিকী উদযাপন — ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা</h2>
@@ -264,8 +321,7 @@
         </div>
         <span class="news-tag">অর্জন, নেতৃত্ব ও সম্মাননা</span>
       </article>
-
-      <!-- সংবাদ ৫: Beyond the Horizon অ্যামেচার রেডিও সেমিনার -->
+      <!-- সংবাদ ৬: Beyond the Horizon অ্যামেচার রেডিও সেমিনার -->
       <article class="news-card" data-category="training">
         <div class="news-meta">০৪ এপ্রিল ২০২৬ • ঢাকা</div>
         <h2>“Beyond the Horizon: From Ground to Orbit” শীর্ষক অ্যামেচার রেডিও সেমিনারে অংশগ্রহণ</h2>
@@ -278,8 +334,7 @@
         </div>
         <span class="news-tag">ক্যাম্প ও প্রশিক্ষণ</span>
       </article>
-
-      <!-- সংবাদ ৬: আগারগাঁও জাতীয় ঈদগাহে ঈদুল ফিতর ২০২৬ -->
+      <!-- সংবাদ ৭: আগারগাঁও জাতীয় ঈদগাহে ঈদুল ফিতর ২০২৬ -->
       <article class="news-card" data-category="service">
         <div class="news-meta">২১ মার্চ ২০২৬ • জাতীয় ঈদগাহ ময়দান, আগারগাঁও, ঢাকা</div>
         <h2>আগারগাঁও জাতীয় ঈদগাহে ঈদুল ফিতর ২০২৬ — মুসল্লিদের স্কাউট সেবা</h2>
@@ -292,8 +347,7 @@
         </div>
         <span class="news-tag">জাতীয় ও সামাজিক সেবা</span>
       </article>
-
-      <!-- সংবাদ ৭: পবিত্র রমজানে ইফতার বিতরণ -->
+      <!-- সংবাদ ৮: পবিত্র রমজানে ইফতার বিতরণ -->
       <article class="news-card" data-category="service">
         <div class="news-meta">১৪ মার্চ ২০২৬ • ঢাকা</div>
         <h2>পবিত্র রমজানে পথচারী ও খেঁটে খাওয়া কর্মজীবীদের মাঝে ইফতার বিতরণ</h2>
@@ -307,8 +361,7 @@
         </div>
         <span class="news-tag">জাতীয় ও সামাজিক সেবা</span>
       </article>
-
-      <!-- সংবাদ ৮: দক্ষতা অর্জন কোর্স সমাপনী ও সনদ বিতরণ -->
+      <!-- সংবাদ ৯: দক্ষতা অর্জন কোর্স সমাপনী ও সনদ বিতরণ -->
       <article class="news-card" data-category="training">
         <div class="news-meta">০৬ মার্চ ২০২৬ • আজিমপুর গভঃ গার্লস হাই স্কুল, ঢাকা</div>
         <h2>‘দক্ষতা অর্জন কোর্স ২০২৬’-এর সনদ বিতরণ, সমাপনী অনুষ্ঠান ও ইফতার মাহফিল</h2>
@@ -320,8 +373,7 @@
         </div>
         <span class="news-tag">ক্যাম্প ও প্রশিক্ষণ</span>
       </article>
-
-      <!-- সংবাদ ৯: সমাজ উন্নয়ন অ্যাওয়ার্ড -->
+      <!-- সংবাদ ১০: সমাজ উন্নয়ন অ্যাওয়ার্ড -->
       <article class="news-card" data-category="award">
         <div class="news-meta">০৪ মার্চ ২০২৬ • বাংলাদেশ স্কাউটস</div>
         <h2>সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২৫ অর্জন — গোলাম সারুয়ার শাকিল ও নূপুর আক্তার হ্যাপি</h2>
@@ -333,8 +385,7 @@
         </div>
         <span class="news-tag">অর্জন, নেতৃত্ব ও সম্মাননা</span>
       </article>
-
-      <!-- সংবাদ ১০: দক্ষতা অর্জন কোর্স উদ্বোধন -->
+      <!-- সংবাদ ১১: দক্ষতা অর্জন কোর্স উদ্বোধন -->
       <article class="news-card" data-category="training">
         <div class="news-meta">২৮ ফেব্রুয়ারি ২০২৬ • তেজগাঁও কলেজ মিলনায়তন, ফার্মগেট, ঢাকা</div>
         <h2>‘দক্ষতা অর্জন কোর্স ২০২৬’-এর উদ্বোধনী অনুষ্ঠানে ফ্রেন্ডস ওপেন স্কাউট গ্রুপ</h2>
@@ -346,8 +397,7 @@
         </div>
         <span class="news-tag">ক্যাম্প ও প্রশিক্ষণ</span>
       </article>
-
-      <!-- সংবাদ ১১: ২১শে ফেব্রুয়ারি শহিদ মিনার নির্মাণ -->
+      <!-- সংবাদ ১২: ২১শে ফেব্রুয়ারি শহিদ মিনার নির্মাণ -->
       <article class="news-card" data-category="service">
         <div class="news-meta">২১ ফেব্রুয়ারি ২০২৬ • বাংলাদেশ</div>
         <h2>২১শে ফেব্রুয়ারির চেতনায় গ্রামের মাটিতে নিজ হাতে গড়া শহিদ মিনার</h2>
@@ -360,8 +410,7 @@
         </div>
         <span class="news-tag">জাতীয় ও সামাজিক সেবা</span>
       </article>
-
-      <!-- সংবাদ ১২: জাতীয় শিক্ষা সপ্তাহ ২০২৬ -->
+      <!-- সংবাদ ১৩: জাতীয় শিক্ষা সপ্তাহ ২০২৬ -->
       <article class="news-card" data-category="service">
         <div class="news-meta">২১ জানুয়ারি ২০২৬ • ওসমানী স্মৃতি মিলনায়তন, ঢাকা</div>
         <h2>“জাতীয় শিক্ষা সপ্তাহ ২০২৬”-এ স্বেচ্ছাসেবক হিসেবে দায়িত্ব পালন</h2>
@@ -375,8 +424,7 @@
         </div>
         <span class="news-tag">জাতীয় ও সামাজিক সেবা</span>
       </article>
-
-      <!-- সংবাদ ১৩: রৌপ্য ইলিশ পদক -->
+      <!-- সংবাদ ১৪: রৌপ্য ইলিশ পদক -->
       <article class="news-card" data-category="award">
         <div class="news-meta">০৮ জানুয়ারি ২০২৬ • বাংলাদেশ স্কাউটস</div>
         <h2>গ্রুপ উপদেষ্টা জনাব মো. ওমর আলী (এলটি)-এর ‘রৌপ্য ইলিশ’ পদক অর্জন</h2>
@@ -386,8 +434,7 @@
         </div>
         <span class="news-tag">অর্জন, নেতৃত্ব ও সম্মাননা</span>
       </article>
-
-      <!-- সংবাদ ১৪: মেডেল অফ মেরিট -->
+      <!-- সংবাদ ১৫: মেডেল অফ মেরিট -->
       <article class="news-card" data-category="award">
         <div class="news-meta">০৮ জানুয়ারি ২০২৬ • বাংলাদেশ স্কাউটস</div>
         <h2>গ্রুপ সম্পাদক মোহাম্মদ আল-আমিন কবির (পি.আর.এস)-এর ‘মেডেল অফ মেরিট’ অর্জন</h2>
@@ -397,8 +444,7 @@
         </div>
         <span class="news-tag">অর্জন, নেতৃত্ব ও সম্মাননা</span>
       </article>
-
-      <!-- সংবাদ ১৫: ন্যাশনাল সার্ভিস অ্যাওয়ার্ড -->
+      <!-- সংবাদ ১৬: ন্যাশনাল সার্ভিস অ্যাওয়ার্ড -->
       <article class="news-card" data-category="award">
         <div class="news-meta">০৮ জানুয়ারি ২০২৬ • বাংলাদেশ স্কাউটস</div>
         <h2>সিনিয়র রোভার মেট মো. জাহিদ-এর ‘ন্যাশনাল সার্ভিস অ্যাওয়ার্ড’ অর্জন</h2>
@@ -409,8 +455,7 @@
         </div>
         <span class="news-tag">অর্জন, নেতৃত্ব ও সম্মাননা</span>
       </article>
-
-      <!-- সংবাদ ১৬: এমারত হোসেন আদর্শ উচ্চ বিদ্যালয় -->
+      <!-- সংবাদ ১৭: এমারত হোসেন আদর্শ উচ্চ বিদ্যালয় -->
       <article class="news-card" data-category="training">
         <div class="news-meta">০৪ জানুয়ারি ২০২৬ • এমারত হোসেন আদর্শ উচ্চ বিদ্যালয়, ঢাকা</div>
         <h2>এমারত হোসেন আদর্শ উচ্চ বিদ্যালয়ের স্কাউট ট্রুপ মিটিংয়ে দিকনির্দেশনামূলক পাঠদান</h2>
@@ -424,10 +469,8 @@
         </div>
         <span class="news-tag">ক্যাম্প ও প্রশিক্ষণ</span>
       </article>
-
     </section>
   </main>
-
   <footer>
     <p>&copy; ২০২৬ ফ্রেন্ডস ওপেন স্কাউট গ্রুপ, ঢাকা। বাংলাদেশ স্কাউটস।</p>
     <p style="margin-top: 6px;">
@@ -435,7 +478,6 @@
       রোভার মেট আর্কাইভ: <a href="https://www.captainhorontoron.com" target="_blank" rel="noopener">Captain হরণতরণ</a>
     </p>
   </footer>
-
   <script>
     function filterNews(category, btn) {
       document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
@@ -449,6 +491,5 @@
       });
     }
   </script>
-
 </body>
 </html>
