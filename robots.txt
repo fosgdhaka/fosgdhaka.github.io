@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fosgdhaka.github.io/sitemap.xml
