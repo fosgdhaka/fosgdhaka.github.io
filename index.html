@@ -11,9 +11,6 @@
 <meta content="index, follow, max-image-preview:large, max-snippet:-1" name="robots"/>
 <meta content="#050506" name="theme-color"/>
 <link href="https://fosgdhaka.github.io/" rel="canonical"/>
-
-
-
 <!-- Open Graph & Social -->
 <meta content="website" property="og:type"/>
 <meta content="Friends Open Scout Group, Dhaka" property="og:site_name"/>
@@ -848,7 +845,7 @@ table.unit-table tbody td {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   font-weight: 300;
   vertical-align: top;
-  word-break: break-word;
+  word-break: normal;
 }
 table.info-table tbody th { color: var(--text-muted); width: 35%; background: rgba(255, 255, 255, 0.02); }
 table.info-table tbody td,
@@ -1057,6 +1054,90 @@ figcaption {
     border-radius: 0 0 12px 12px;
   }
 }
+
+/* Never chop Bengali names mid-word on any screen */
+table.info-table th,
+table.info-table td,
+table.unit-table th,
+table.unit-table td {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none;
+}
+
+/* Mobile Luxury Roster Card Layout for multi-column .unit-table (Zero cramped columns!) */
+@media (max-width: 640px) {
+  table.unit-table {
+    border: none;
+    background: transparent;
+    display: block;
+  }
+  table.unit-table thead {
+    display: none;
+  }
+  table.unit-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  table.unit-table tbody tr {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-elevated) !important;
+    border: 1px solid var(--border-hair);
+    border-radius: 13px;
+    padding: 11px 13px;
+    gap: 6px;
+  }
+  table.unit-table tbody td {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 4px 0 !important;
+    border: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    text-align: right !important;
+    font-size: 13.8px;
+    line-height: 1.6;
+  }
+  table.unit-table tbody td:last-child {
+    border-bottom: none !important;
+    padding-bottom: 0 !important;
+  }
+  table.unit-table tbody td:first-child {
+    text-align: left !important;
+    justify-content: flex-start;
+    color: var(--text-muted);
+    font-size: 12px;
+    padding-top: 0 !important;
+    padding-bottom: 5px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09) !important;
+  }
+  table.unit-table tbody td::before {
+    content: attr(data-label);
+    color: var(--text-muted);
+    font-size: 12px;
+    flex: 0 0 auto;
+    text-align: left;
+    white-space: nowrap;
+  }
+  body.lang-en table.unit-table tbody td::before {
+    content: attr(data-label-en);
+  }
+  table.unit-table tbody td .status-badge {
+    margin-left: auto;
+  }
+  table.info-table tbody th {
+    width: 40%;
+    font-size: 13px;
+  }
+  table.info-table tbody td {
+    font-size: 13.5px;
+  }
+}
 </style>
 <link as="image" fetchpriority="high" href="IMG_7038_Original.jpeg" rel="preload"/><link as="image" fetchpriority="high" href="IMG_6486.jpeg" rel="preload"/><link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050506'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23d8d8dc' stroke-opacity='0.3' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23ededf0' font-family='Georgia,serif' font-style='italic' font-size='22'%3EFOSG%3C/text%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/><link href="IMG_6369.jpeg" rel="apple-touch-icon"/><meta content="Friends Open Scout Group, Dhaka — Official Scout &amp; Rover Unit Portal" property="og:image:alt"/></head>
 <body>
@@ -1204,14 +1285,14 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>এস.এম মেসবাহুল কবির</td>
-<td>১১-০৪-২০১৭ – ২৫-০৪-২০২১</td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম" data-label-en="Name">এস.এম মেসবাহুল কবির</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১১-০৪-২০১৭ – ২৫-০৪-২০২১</td>
 </tr>
 <tr>
-<td>০২</td>
-<td>এস.এম মফিজুল হক বরকত</td>
-<td>২৬-০৪-২০২১ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০২</td>
+<td data-label="নাম" data-label-en="Name">এস.এম মফিজুল হক বরকত</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">২৬-০৪-২০২১ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 </tbody>
 </table>
@@ -1229,10 +1310,10 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>মোহাম্মদ আল-আমিন কবির (পি.আর.এস)<small>সহকারী লিডার ট্রেইনার (ALT)</small></td>
-<td>সম্পাদক ও রোভার স্কাউট লিডার</td>
-<td>১১-০৪-২০১৭ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম ও যোগ্যতা" data-label-en="Name &amp; Qualification">মোহাম্মদ আল-আমিন কবির (পি.আর.এস)<small>সহকারী লিডার ট্রেইনার (ALT)</small></td>
+<td data-label="দায়িত্ব" data-label-en="দায়িত্ব">সম্পাদক ও রোভার স্কাউট লিডার</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১১-০৪-২০১৭ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 </tbody>
 </table>
@@ -1249,14 +1330,14 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>মোহাম্মদ আল-আমিন কবির (পি.আর.এস)</td>
-<td>১১-০৪-২০১৭ – ২৫-০৪-২০২১</td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম" data-label-en="Name">মোহাম্মদ আল-আমিন কবির (পি.আর.এস)</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১১-০৪-২০১৭ – ২৫-০৪-২০২১</td>
 </tr>
 <tr>
-<td>০২</td>
-<td>মোঃ মোক্তার হোসেন উডব্যাজার</td>
-<td>২৬-০৪-২০২১ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০২</td>
+<td data-label="নাম" data-label-en="Name">মোঃ মোক্তার হোসেন উডব্যাজার</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">২৬-০৪-২০২১ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 </tbody>
 </table>
@@ -1278,40 +1359,40 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>মোঃ আহসান উল্লাহ খান</td>
-<td>ক ইউনিট</td>
-<td>১১-০৪-২০১৭ – ২২-০৪-২০১৯</td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম" data-label-en="Name">মোঃ আহসান উল্লাহ খান</td>
+<td data-label="ইউনিট" data-label-en="Unit">ক ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১১-০৪-২০১৭ – ২২-০৪-২০১৯</td>
 </tr>
 <tr>
-<td>০২</td>
-<td>মোঃ আজহারুল ইসলাম নাদিম</td>
-<td>ক ইউনিট</td>
-<td>২৩-০৪-২০১৯ – ১৫-০৮-২০২১</td>
+<td data-label="নং" data-label-en="No.">০২</td>
+<td data-label="নাম" data-label-en="Name">মোঃ আজহারুল ইসলাম নাদিম</td>
+<td data-label="ইউনিট" data-label-en="Unit">ক ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">২৩-০৪-২০১৯ – ১৫-০৮-২০২১</td>
 </tr>
 <tr>
-<td>০৩</td>
-<td>গোলাম সারুয়ার শাকিল</td>
-<td>ক ইউনিট</td>
-<td>১৬-০৮-২০২১ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০৩</td>
+<td data-label="নাম" data-label-en="Name">গোলাম সারুয়ার শাকিল</td>
+<td data-label="ইউনিট" data-label-en="Unit">ক ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১৬-০৮-২০২১ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 <tr>
-<td>০৪</td>
-<td>মোঃ জাহিদ</td>
-<td>খ ইউনিট</td>
-<td>১৮-০৫-২০২২ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০৪</td>
+<td data-label="নাম" data-label-en="Name">মোঃ জাহিদ</td>
+<td data-label="ইউনিট" data-label-en="Unit">খ ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১৮-০৫-২০২২ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 <tr>
-<td>০৫</td>
-<td>কাজী শাহেদ উদ্দিন</td>
-<td>গ ইউনিট</td>
-<td>২১-০৩-২০২৫ – ১০-০৪-২০২৬</td>
+<td data-label="নং" data-label-en="No.">০৫</td>
+<td data-label="নাম" data-label-en="Name">কাজী শাহেদ উদ্দিন</td>
+<td data-label="ইউনিট" data-label-en="Unit">গ ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">২১-০৩-২০২৫ – ১০-০৪-২০২৬</td>
 </tr>
 <tr>
-<td>০৬</td>
-<td>রিফাত বিন খালেক</td>
-<td>গ ইউনিট</td>
-<td>১১-০৪-২০২৬ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০৬</td>
+<td data-label="নাম" data-label-en="Name">রিফাত বিন খালেক</td>
+<td data-label="ইউনিট" data-label-en="Unit">গ ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১১-০৪-২০২৬ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 </tbody>
 </table>
@@ -1329,28 +1410,28 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>মনিয়া আক্তার</td>
-<td>ক ইউনিট</td>
-<td>১১-০৪-২০১৭ – ১৬-০২-২০২৩</td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম" data-label-en="Name">মনিয়া আক্তার</td>
+<td data-label="ইউনিট" data-label-en="Unit">ক ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১১-০৪-২০১৭ – ১৬-০২-২০২৩</td>
 </tr>
 <tr>
-<td>০২</td>
-<td>সানজিদা আক্তার</td>
-<td>ক ইউনিট</td>
-<td>১৭-০৪-২০২৩ – ২০-০৩-২০২৪</td>
+<td data-label="নং" data-label-en="No.">০২</td>
+<td data-label="নাম" data-label-en="Name">সানজিদা আক্তার</td>
+<td data-label="ইউনিট" data-label-en="Unit">ক ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">১৭-০৪-২০২৩ – ২০-০৩-২০২৪</td>
 </tr>
 <tr>
-<td>০৩</td>
-<td>নূপুর আক্তার হ্যাপি</td>
-<td>ক ইউনিট</td>
-<td>২১-০৩-২০২৪ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
+<td data-label="নং" data-label-en="No.">০৩</td>
+<td data-label="নাম" data-label-en="Name">নূপুর আক্তার হ্যাপি</td>
+<td data-label="ইউনিট" data-label-en="Unit">ক ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">২১-০৩-২০২৪ – বর্তমান <span class="status-badge i18n-text" data-bn="চলমান" data-en="Active">চলমান</span></td>
 </tr>
 <tr>
-<td>০৪</td>
-<td>মোছাঃ মুক্তা আক্তার</td>
-<td>খ ইউনিট</td>
-<td>২১-০৩-২০২৫ – ২৫-০৬-২০২৬</td>
+<td data-label="নং" data-label-en="No.">০৪</td>
+<td data-label="নাম" data-label-en="Name">মোছাঃ মুক্তা আক্তার</td>
+<td data-label="ইউনিট" data-label-en="Unit">খ ইউনিট</td>
+<td data-label="মেয়াদকাল" data-label-en="মেয়াদকাল">২১-০৩-২০২৫ – ২৫-০৬-২০২৬</td>
 </tr>
 </tbody>
 </table>
@@ -1378,10 +1459,10 @@ figcaption {
 <tr><th class="i18n-text" data-bn="নং" data-en="No.">নং</th><th class="i18n-text" data-bn="নাম" data-en="Name">নাম</th><th class="i18n-text" data-bn="পদবি" data-en="Rank">পদবি</th><th class="i18n-text" data-bn="ইউনিট / শাখা" data-en="Unit / Section">ইউনিট / শাখা</th></tr>
 </thead>
 <tbody>
-<tr><td>০১</td><td>রিফাত বিন খালেক</td><td>রোভার মেট (পরবর্তীতে ১১-০৪-২০২৬ থেকে সিনিয়র রোভার মেট, গ ইউনিট)</td><td>রোভার ইউনিট</td></tr>
-<tr><td>০২</td><td>শাহরিয়ার আহম্মেদ</td><td>রোভার মেট</td><td>রোভার ইউনিট</td></tr>
-<tr><td>০৩</td><td>মাহমুদ হাসান তন্ময়</td><td>রোভার মেট</td><td>রোভার ইউনিট</td></tr>
-<tr><td>০৪</td><td>কামরুন্নাহার দিয়া</td><td>রোভার মেট</td><td>গার্ল-ইন-রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০১</td><td data-label="নাম" data-label-en="Name">রিফাত বিন খালেক</td><td data-label="পদবি" data-label-en="Rank">রোভার মেট (পরবর্তীতে ১১-০৪-২০২৬ থেকে সিনিয়র রোভার মেট, গ ইউনিট)</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০২</td><td data-label="নাম" data-label-en="Name">শাহরিয়ার আহম্মেদ</td><td data-label="পদবি" data-label-en="Rank">রোভার মেট</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০৩</td><td data-label="নাম" data-label-en="Name">মাহমুদ হাসান তন্ময়</td><td data-label="পদবি" data-label-en="Rank">রোভার মেট</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০৪</td><td data-label="নাম" data-label-en="Name">কামরুন্নাহার দিয়া</td><td data-label="পদবি" data-label-en="Rank">রোভার মেট</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">গার্ল-ইন-রোভার ইউনিট</td></tr>
 </tbody>
 </table>
 <div class="photo-grid">
@@ -1419,9 +1500,9 @@ figcaption {
 <tr><th class="i18n-text" data-bn="নং" data-en="No.">নং</th><th class="i18n-text" data-bn="নাম" data-en="Name">নাম</th><th class="i18n-text" data-bn="পদবি" data-en="Rank">পদবি</th><th class="i18n-text" data-bn="ইউনিট / শাখা" data-en="Unit / Section">ইউনিট / শাখা</th></tr>
 </thead>
 <tbody>
-<tr><td>০১</td><td>সাজিদুল ইসলাম</td><td>সহকারী রোভার মেট</td><td>রোভার ইউনিট</td></tr>
-<tr><td>০২</td><td>আবির রহমান আকাশ</td><td>সহকারী রোভার মেট</td><td>রোভার ইউনিট</td></tr>
-<tr><td>০৩</td><td>তানিয়া আক্তার</td><td>সহকারী রোভার মেট</td><td>গার্ল-ইন-রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০১</td><td data-label="নাম" data-label-en="Name">সাজিদুল ইসলাম</td><td data-label="পদবি" data-label-en="Rank">সহকারী রোভার মেট</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০২</td><td data-label="নাম" data-label-en="Name">আবির রহমান আকাশ</td><td data-label="পদবি" data-label-en="Rank">সহকারী রোভার মেট</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">রোভার ইউনিট</td></tr>
+<tr><td data-label="নং" data-label-en="No.">০৩</td><td data-label="নাম" data-label-en="Name">তানিয়া আক্তার</td><td data-label="পদবি" data-label-en="Rank">সহকারী রোভার মেট</td><td data-label="ইউনিট / শাখা" data-label-en="Unit / Section">গার্ল-ইন-রোভার ইউনিট</td></tr>
 </tbody>
 </table>
 <div class="photo-grid">
@@ -1461,28 +1542,28 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>মোঃ আল সামিদ</td>
-<td>সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২১</td>
-<td>স্কাউট শাখা</td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম" data-label-en="Name">মোঃ আল সামিদ</td>
+<td data-label="অ্যাওয়ার্ডের নাম" data-label-en="অ্যাওয়ার্ডের নাম">সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২১</td>
+<td data-label="শাখা" data-label-en="Section">স্কাউট শাখা</td>
 </tr>
 <tr>
-<td>০২</td>
-<td>রিফাত বিন খালেক</td>
-<td>প্রেসিডেন্ট স্কাউট অ্যাওয়ার্ড ২০২১ ও সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২২</td>
-<td>স্কাউট শাখা</td>
+<td data-label="নং" data-label-en="No.">০২</td>
+<td data-label="নাম" data-label-en="Name">রিফাত বিন খালেক</td>
+<td data-label="অ্যাওয়ার্ডের নাম" data-label-en="অ্যাওয়ার্ডের নাম">প্রেসিডেন্ট স্কাউট অ্যাওয়ার্ড ২০২১ ও সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২২</td>
+<td data-label="শাখা" data-label-en="Section">স্কাউট শাখা</td>
 </tr>
 <tr>
-<td>০৩</td>
-<td>গোলাম সারুয়ার শাকিল</td>
-<td>সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২৫</td>
-<td>রোভার শাখা</td>
+<td data-label="নং" data-label-en="No.">০৩</td>
+<td data-label="নাম" data-label-en="Name">গোলাম সারুয়ার শাকিল</td>
+<td data-label="অ্যাওয়ার্ডের নাম" data-label-en="অ্যাওয়ার্ডের নাম">সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২৫</td>
+<td data-label="শাখা" data-label-en="Section">রোভার শাখা</td>
 </tr>
 <tr>
-<td>০৪</td>
-<td>নূপুর আক্তার হ্যাপি</td>
-<td>সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২৫</td>
-<td>রোভার শাখা</td>
+<td data-label="নং" data-label-en="No.">০৪</td>
+<td data-label="নাম" data-label-en="Name">নূপুর আক্তার হ্যাপি</td>
+<td data-label="অ্যাওয়ার্ডের নাম" data-label-en="অ্যাওয়ার্ডের নাম">সমাজ উন্নয়ন অ্যাওয়ার্ড ২০২৫</td>
+<td data-label="শাখা" data-label-en="Section">রোভার শাখা</td>
 </tr>
 </tbody>
 </table>
@@ -1500,22 +1581,22 @@ figcaption {
 </thead>
 <tbody>
 <tr>
-<td>০১</td>
-<td>জনাব মো. ওমর আলী (এলটি)</td>
-<td>গ্রুপ উপদেষ্টা (কমিশনার, ঢাকা জেলা রোভার)</td>
-<td>রৌপ্য ইলিশ (Silver Hilsa) • ০৮ জানুয়ারি ২০২৬</td>
+<td data-label="নং" data-label-en="No.">০১</td>
+<td data-label="নাম" data-label-en="Name">জনাব মো. ওমর আলী (এলটি)</td>
+<td data-label="গ্রুপ পরিচয়" data-label-en="গ্রুপ পরিচয়">গ্রুপ উপদেষ্টা (কমিশনার, ঢাকা জেলা রোভার)</td>
+<td data-label="অ্যাওয়ার্ডের নাম ও তারিখ" data-label-en="অ্যাওয়ার্ডের নাম ও তারিখ">রৌপ্য ইলিশ (Silver Hilsa) • ০৮ জানুয়ারি ২০২৬</td>
 </tr>
 <tr>
-<td>০২</td>
-<td>মোহাম্মদ আল-আমিন কবির (পি.আর.এস)</td>
-<td>গ্রুপ সম্পাদক, রোভার স্কাউট লিডার ও সহকারী লিডার ট্রেইনার (ALT)</td>
-<td>মেডেল অফ মেরিট (Medal of Merit) • ০৮ জানুয়ারি ২০২৬</td>
+<td data-label="নং" data-label-en="No.">০২</td>
+<td data-label="নাম" data-label-en="Name">মোহাম্মদ আল-আমিন কবির (পি.আর.এস)</td>
+<td data-label="গ্রুপ পরিচয়" data-label-en="গ্রুপ পরিচয়">গ্রুপ সম্পাদক, রোভার স্কাউট লিডার ও সহকারী লিডার ট্রেইনার (ALT)</td>
+<td data-label="অ্যাওয়ার্ডের নাম ও তারিখ" data-label-en="অ্যাওয়ার্ডের নাম ও তারিখ">মেডেল অফ মেরিট (Medal of Merit) • ০৮ জানুয়ারি ২০২৬</td>
 </tr>
 <tr>
-<td>০৩</td>
-<td>মোঃ জাহিদ</td>
-<td>সিনিয়র রোভার মেট (খ ইউনিট)</td>
-<td>ন্যাশনাল সার্ভিস অ্যাওয়ার্ড (National Service Award) • ০৮ জানুয়ারি ২০২৬</td>
+<td data-label="নং" data-label-en="No.">০৩</td>
+<td data-label="নাম" data-label-en="Name">মোঃ জাহিদ</td>
+<td data-label="গ্রুপ পরিচয়" data-label-en="গ্রুপ পরিচয়">সিনিয়র রোভার মেট (খ ইউনিট)</td>
+<td data-label="অ্যাওয়ার্ডের নাম ও তারিখ" data-label-en="অ্যাওয়ার্ডের নাম ও তারিখ">ন্যাশনাল সার্ভিস অ্যাওয়ার্ড (National Service Award) • ০৮ জানুয়ারি ২০২৬</td>
 </tr>
 </tbody>
 </table>
